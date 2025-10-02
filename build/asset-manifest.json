@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/static/css/main.fb665e37.css",
+    "main.js": "/static/js/main.35b07db9.js",
+    "static/js/453.204401b2.chunk.js": "/static/js/453.204401b2.chunk.js",
+    "static/media/vid.mp4": "/static/media/vid.c278d2ea065f874c4b38.mp4",
+    "static/media/nasa1.png": "/static/media/nasa1.0069e0568e370d24e351.png",
+    "static/media/canva.png": "/static/media/canva.0d7510b0bb3a4e7fa0e2.png",
+    "static/media/jira6.webp": "/static/media/jira6.231317fc81fc5e032b85.webp",
+    "static/media/jira9.webp": "/static/media/jira9.da2129801142dfa0d1b0.webp",
+    "static/media/jira12.webp": "/static/media/jira12.2a5d96c0b497e894b8eb.webp",
+    "static/media/jira11.webp": "/static/media/jira11.b0c0ed6f19a8d0b99ce2.webp",
+    "static/media/jira7.webp": "/static/media/jira7.50f8d9e0bcfc66d891fd.webp",
+    "static/media/jira8.webp": "/static/media/jira8.c50ad17876e3c723f3d9.webp",
+    "static/media/jira13.webp": "/static/media/jira13.fb952b8a43b1cffa6127.webp",
+    "static/media/visa1.webp": "/static/media/visa1.7ad8c30bf74aaad69a95.webp",
+    "static/media/jira3.webp": "/static/media/jira3.94a7dfe569061d0f486f.webp",
+    "static/media/jira5.webp": "/static/media/jira5.b9a523b986f40df32a86.webp",
+    "static/media/air.png": "/static/media/air.819e738500a88bec2153.png",
+    "static/media/jira.png": "/static/media/jira.f04135c23f105d1b40c8.png",
+    "static/media/jira4.webp": "/static/media/jira4.fcec61892a1890e69a1c.webp",
+    "static/media/domions.png": "/static/media/domions.1795d4210dd532022438.png",
+    "static/media/jira1.webp": "/static/media/jira1.bcedce8df8e4be9801f9.webp",
+    "static/media/jira2.webp": "/static/media/jira2.b7708009a943aa208cda.webp",
+    "static/media/jira20.webp": "/static/media/jira20.0b27fdf3b786e3fce3c5.webp",
+    "static/media/jira18.webp": "/static/media/jira18.6de02c8255240a61259c.webp",
+    "static/media/ford2.svg": "/static/media/ford2.dcc9936f92a45fa2160a4966a1b4b0f6.svg",
+    "static/media/jira19.webp": "/static/media/jira19.70bb048fc7409b7180b4.webp",
+    "static/media/jira15.webp": "/static/media/jira15.9c70fbfad018af585884.webp",
+    "static/media/jira14.webp": "/static/media/jira14.a9d64031fb74f8b8efbc.webp",
+    "static/media/jira17.webp": "/static/media/jira17.9fa399c9cea81dcd38f7.webp",
+    "static/media/jira16.webp": "/static/media/jira16.e683e5ada07192134457.webp",
+    "index.html": "/index.html",
+    "main.fb665e37.css.map": "/static/css/main.fb665e37.css.map",
+    "main.35b07db9.js.map": "/static/js/main.35b07db9.js.map",
+    "453.204401b2.chunk.js.map": "/static/js/453.204401b2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fb665e37.css",
+    "static/js/main.35b07db9.js"
+  ]
+}
